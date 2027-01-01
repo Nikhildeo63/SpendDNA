@@ -70,3 +70,14 @@ Through this project, I practised data cleaning, data transformation, vendor sta
 MCA Student | NIT Jamshedpur
 
 Data Science / Data Analytics – September 2026 Batch
+
+## Project Output
+
+### Part 1
+![SpendDNA Output - Part 1](SpendDNA_Output1.png)
+
+### Part 2
+![SpendDNA Output - Part 2](spendDNA-output2.png)
+
+### Part 3
+![SpendDNA Output - Part 3](spendDNA-output3.png)
